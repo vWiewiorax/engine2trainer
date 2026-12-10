@@ -8,8 +8,10 @@ plugins {
 
 android {
     namespace = "com.example.trainer"
-    compileSdk = flutter.compileSdkVersion
-    ndkVersion = flutter.ndkVersion
+    // flutter_tts needs SDK 36; camera/firebase/mlkit plugins need NDK 27.
+    // Keep above flutter.* defaults or release builds fail on plugin checks.
+    compileSdk = 36
+    ndkVersion = "27.0.12077973"
 
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_11

@@ -392,7 +392,7 @@ class _LiveScreenState extends State<LiveScreen> {
                       child: Transform(
                         alignment: Alignment.center,
                         transform: !_front && _mirror
-                            ? (Matrix4.identity()..scaleByDouble(-1.0, 1.0, 1.0, 1.0))
+                            ? (Matrix4.identity()..scale(-1.0, 1.0, 1.0))
                             : Matrix4.identity(),
                         child: Stack(
                           children: [
